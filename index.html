@@ -3,13 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CCNA Final Routing Quiz (Full Text Version)</title>
+    <title>Switching & Routing TEST-BANK</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <link rel="stylesheet" href="cdnjs.cloudflare.com">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .english-text {
+            font-family: 'Roboto', sans-serif;
+            direction: ltr;
+            text-align: left;
+        }
+        .option-label {
+            min-width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 2px solid #e5e7eb;
+            margin-right: 12px;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+        .selected .option-label {
+            background-color: #2563eb;
+            color: white;
+            border-color: #2563eb;
+        }
+        .correct .option-label {
+            background-color: #10b981;
+            color: white;
+            border-color: #10b981;
+        }
+        .wrong .option-label {
+            background-color: #ef4444;
+            color: white;
+            border-color: #ef4444;
+        }
+        .question-card {
+            transition: transform 0.2s;
+        }
+        .question-card:hover {
+            transform: translateY(-2px);
+        }
         .pa{
            animation: pulse 2s infinite;
         }
@@ -27,153 +69,93 @@
             opacity: 1;
           }
         }
-        .icon-box {
-  display: flex; /* Aligns the icon and content side-by-side */
-  align-items: flex-start; /* Aligns items to the start of the cross axis */
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  max-width: 300px;
-}
-
-.icon-wrapper {
-  margin-right: 15px;
-}
-
-.icon {
-  font-size: 36px; /* Makes the icon larger */
-  color: #04AA6D; /* Adds color to the icon */
-}
-
-.box-title {
-  margin: 0 0 10px 0;
-  font-size: 18px;
-}
-
-.box-description {
-  margin: 0;
-  font-size: 14px;
-  color: #555;
-}
-
-        body {
-            font-family: 'Cairo', sans-serif;
-            background-color: #f8fafc;
-        }
-        .english-text {
-            font-family: 'Roboto', sans-serif;
-            direction: ltr;
-            text-align: left;
-        }
-        .option-label {
-            min-width: 30px;
-            height: 30px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            border: 2px solid #e5e7eb;
-            margin-right: 10px;
-            font-weight: bold;
-            transition: all 0.2s;
-        }
-        .selected .option-label {
-            background-color: #273b5b;
-            color: white;
-            border-color: #3b82f6;
-        }
-        .correct .option-label {
-            background-color: #10b981;
-            color: white;
-            border-color: #10b981;
-        }
-        .wrong .option-label {
-            background-color: #ef4444;
-            color: white;
-            border-color: #ef4444;
-        }
+        
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
     <!-- Header -->
-    <header class="bg-white shadow-sm p-4 sticky top-0 z-50">
+    <header class="bg-white shadow-md p-4 sticky top-0 z-50">
         <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-xl md:text-2xl font-bold text-gray-800">Final Routing Quiz (Solved)</h1>
+            <h1 class="text-xl md:text-2xl font-bold text-gray-800">Switching & Routing Bank</h1>
             <div class="flex items-center gap-4">
-                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-bold">
-                    النتيجة: <span id="score-counter">0</span>
-                </span>
-                <span class="text-gray-500 text-sm" id="progress-indicator"></span>
+                <div class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-bold shadow-sm">
+                    النتيجة: <span id="score-counter" class="text-xl">0</span>
+                </div>
+                <span class="text-gray-500 text-sm font-medium hidden md:inline" id="progress-indicator"></span>
             </div>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main class="flex-grow container mx-auto p-4 md:p-6 max-w-4xl">
+    <main class="flex-grow container mx-auto p-4 md:p-8 max-w-5xl">
         
         <!-- Welcome Screen -->
-        <div id="start-screen" class="bg-white rounded-2xl shadow-lg p-8 text-center mt-10">
-            <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <svg class="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+        <div id="start-screen" class="bg-white rounded-3xl shadow-xl p-8 md:p-12 text-center mt-8">
+            <div class="w-24 h-24 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-8 animate-bounce">
+                <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
                 </svg>
             </div>
-            </p>
             
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 text-right">
-                <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
-                    <span class="block text-gray-400 text-xs">عدد الأسئلة</span>
-                    <span class="text-xl font-bold text-gray-800" id="total-q-count">0</span>
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-6 mb-10 max-w-3xl mx-auto">
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
+                    <span class="block text-gray-400 text-sm mb-1">عدد الأسئلة</span>
+                    <span class="text-2xl font-bold text-gray-800" id="total-q-count">0</span>
                 </div>
-                <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
-                    <span class="block text-gray-400 text-xs">نظام العرض</span>
-                    <span class="text-xl font-bold text-gray-800">20 سؤال / صفحة</span>
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
+                    <span class="block text-gray-400 text-sm mb-1">الصفحات</span>
+                    <span class="text-2xl font-bold text-gray-800">20 / صفحة</span>
                 </div>
             </div>
 
             <div class="flex flex-col md:flex-row gap-4 justify-center">
-                <button onclick="startQuiz()" class="bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold py-4 px-8 rounded-xl transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
-                 <!-- Default size -->
-<i class="material-icons pa" style="font-size: 40px;"  >&#xe90d;</i>
+                <button onclick="startQuiz(false)" class="bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold py-4 px-10 rounded-xl transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                           <i class="material-icons pa" style="font-size: 40px;"  >&#xe90d;</i>
+
                 </button>
-                <button onclick="startRandomQuiz()" class="bg-purple-600 hover:bg-purple-700 text-white text-lg font-bold py-4 px-8 rounded-xl transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-2">
-                    أسئلة عشوائيه
+                <button onclick="startQuiz(true)" class="bg-purple-600 hover:bg-purple-700 text-white text-lg font-bold py-4 px-10 rounded-xl transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                     (أسئلة عشوائية)
                 </button>
             </div>
         </div>
 
         <!-- Quiz Screen -->
         <div id="quiz-screen" class="hidden">
-            <div id="questions-container" class="space-y-6">
+            <div id="questions-container" class="space-y-8">
                 <!-- Questions will be injected here -->
             </div>
 
             <!-- Pagination Controls -->
-            <div class="mt-8 flex justify-between items-center bg-white p-4 rounded-xl shadow-sm border border-gray-100">
-                <span id="page-info" class="text-gray-600 font-medium"></span>
-                <button id="next-page-btn" onclick="nextPage()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed transition">
+            <div class="mt-10 flex justify-between items-center bg-white p-6 rounded-2xl shadow-lg border border-gray-100 sticky bottom-4 z-40">
+                <span id="page-info" class="text-gray-600 font-bold text-lg"></span>
+                <button id="next-page-btn" onclick="nextPage()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl disabled:opacity-50 disabled:cursor-not-allowed transition transform hover:scale-105 shadow-md">
                     الصفحة التالية ⬅️
                 </button>
             </div>
         </div>
 
         <!-- Result Screen -->
-        <div id="result-screen" class="hidden bg-white rounded-2xl shadow-lg p-8 text-center mt-10">
-            <h2 class="text-3xl font-bold text-gray-900 mb-2">النتيجة النهائية</h2>
-            <div class="text-6xl font-bold text-blue-600 my-6" id="final-score">0%</div>
-            <p class="text-gray-600 mb-8">لقد أجبت على <span id="answered-count">0</span> من أصل <span id="total-count-final">0</span> سؤال</p>
-            <button onclick="location.reload()" class="bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-8 rounded-lg transition">
-                القائمة الرئيسية
+        <div id="result-screen" class="hidden bg-white rounded-3xl shadow-2xl p-12 text-center mt-10 max-w-2xl mx-auto">
+            <div class="mb-6">
+                <span class="text-6xl">🏆</span>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">النتيجة النهائية</h2>
+            <div class="text-7xl font-bold text-blue-600 my-8 font-mono" id="final-score">0%</div>
+            <div class="bg-gray-50 rounded-xl p-6 mb-8">
+                <p class="text-gray-600 text-lg">لقد أجبت بشكل صحيح على <span id="correct-count" class="font-bold text-green-600">0</span> سؤال</p>
+                <p class="text-gray-500 mt-2">من أصل <span id="total-count-final" class="font-bold text-gray-800">0</span> سؤال</p>
+            </div>
+            <button onclick="location.reload()" class="bg-gray-800 hover:bg-gray-900 text-white font-bold py-4 px-10 rounded-xl transition shadow-lg w-full md:w-auto">
+                العودة للقائمة الرئيسية
             </button>
         </div>
 
     </main>
 
     <script>
-        // Database of Questions (Extracted from "Final Routing(solved).pdf")
-        // Exhibits/Images removed.
-        const questionsDB = [
+        // --- DATA SECTION: Extracted from "Switching Routing TEST-BANK محلول.pdf" ---
+        const originalQuestionsDB = [
             {
                 q: "A client device on an Ethernet segment needs an IP address in order to communicate on the network. A DHCP server with IP address 192.168.1.1 has been configured and enabled on the network. How will a client device obtain a usable IP address for this network?",
                 options: [
@@ -182,7 +164,7 @@
                     "Send a DHCPDISCOVER message to physical address FF-FF-FF-FF-FF-FF.",
                     "Send a DHCPREQUEST packet to IP address 255.255.255.255."
                 ],
-                answer: 2 // DHCPDISCOVER to broadcast
+                answer: 2
             },
             {
                 q: "A company uses DHCP servers to dynamically assign IPv4 addresses to employee workstations. The address lease duration is set as 5 days. An employee returns to the office after an absence of one week. When the employee boots the workstation, it sends a message to obtain an IP address. Which Layer 2 and Layer 3 destination addresses will the message contain?",
@@ -192,7 +174,7 @@
                     "FF-FF-FF-FF-FF-FF and 255.255.255.255",
                     "MAC address of the DHCP server and 255.255.255.255"
                 ],
-                answer: 2 // Broadcast MAC and Broadcast IP
+                answer: 2
             },
             {
                 q: "A company uses DHCP to manage IP address deployment for employee workstations. The IT department deploys multiple DHCP servers in the data center and uses DHCP relay agents to facilitate the DHCP requests from workstations. Which two UDP ports are used to forward DHCP traffic?",
@@ -202,7 +184,7 @@
                     "67 and 68",
                     "80 and 81"
                 ],
-                answer: 2 // 67 and 68
+                answer: 2
             },
             {
                 q: "A company uses the method SLAAC to configure IPv6 addresses for the workstations of the employees. A network administrator configured the IPv6 address on the LAN interface of the router. The interface status is UP. However, the workstations on the LAN segment did not obtain the correct prefix and prefix length. What else should be configured on the router that is attached to the LAN segment for the workstations to obtain the information?",
@@ -212,7 +194,7 @@
                     "R1(config)# ipv6 unicast-routing",
                     "R1(config-if)# ipv6 nd other-config-flag"
                 ],
-                answer: 2 // ipv6 unicast-routing
+                answer: 2
             },
             {
                 q: "A company uses the SLAAC method to configure IPv6 addresses for the employee workstations. Which address will a client use as its default gateway?",
@@ -222,7 +204,7 @@
                     "the all-routers multicast address",
                     "the link-local address of the router interface that is attached to the network"
                 ],
-                answer: 3 // link-local address
+                answer: 3
             },
             {
                 q: "A DHCP-enabled client PC has just booted. During which two steps will the client PC use broadcast messages when communicating with a DHCP server?",
@@ -232,7 +214,7 @@
                     "DHCPOFFER and DHCPNAK",
                     "DHCPREQUEST and DHCPNAK"
                 ],
-                answer: 0 // DISCOVER and REQUEST are broadcast by client
+                answer: 0
             },
             {
                 q: "A host PC is attempting to lease an address through DHCP. What message is sent by the server to let the client know it can use the provided IP information?",
@@ -242,17 +224,17 @@
                     "DHCPREQUEST",
                     "DHCPACK"
                 ],
-                answer: 3 // DHCPACK
+                answer: 3
             },
             {
                 q: "A network administrator configures a router to send RA messages with M flag as 0 and O flag as 1. Which statement describes the effect of this configuration when a PC tries to configure its IPv6 address?",
                 options: [
-                    "It should contact a DHCPv6 server for the prefix, the prefix-length information, and an interface ID.",
+                    "It should contact a DHCPv6 server for the prefix... and interface ID...",
                     "It should use the information that is contained in the RA message and contact a DHCPv6 server for additional information.",
                     "It should use the information that is contained in the RA message exclusively.",
                     "It should contact a DHCPv6 server for all the information that it needs."
                 ],
-                answer: 1 // Stateless DHCPv6 (SLAAC + DHCP for others)
+                answer: 1
             },
             {
                 q: "A network administrator is analyzing the features that are supported by different first-hop router redundancy protocols. Which statement describes a feature that is associated with HSRP?",
@@ -262,27 +244,27 @@
                     "It allows load balancing between a group of redundant routers.",
                     "It uses ICMP messages in order to assign the default gateway to hosts."
                 ],
-                answer: 0 // Active and Standby
+                answer: 0
             },
             {
-                q: "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem. What method is typically used to configure the connection to the phone company?",
+                q: "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem that is connected to the local phone company. What method is typically used to configure the connection to the phone company?",
                 options: [
                     "Set the WAN connection in the wireless router as a DHCP client.",
                     "Set the connection between the wireless router and the DSL modem as a private IP network.",
                     "Set the DSL modem as a DHCP client to get a public IP address from the wireless router.",
                     "Set the DSL modem as a DHCP client to the phone company and a DHCP server for the internal connection."
                 ],
-                answer: 0 // WAN connection as DHCP client (typically)
+                answer: 0
             },
             {
                 q: "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
                 options: [
-                    "The host sends an ICMPv6 echo request message.",
-                    "The host sends an ICMPv6 neighbor solicitation message to the learned address.",
-                    "The host checks the local neighbor cache.",
-                    "The host sends an ARP broadcast."
+                    "The host sends an ICMPv6 echo request message...",
+                    "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address...",
+                    "The host checks the local neighbor cache...",
+                    "The host sends an ARP broadcast..."
                 ],
-                answer: 1 // Neighbor Solicitation (DAD)
+                answer: 1
             },
             {
                 q: "An administrator issues the commands: Router(config)# interface g0/1 -> Router(config-if)# ip address dhcp. What is the administrator trying to achieve?",
@@ -292,7 +274,7 @@
                     "configuring the router to act as a relay agent",
                     "configuring the router to resolve IP address conflicts"
                 ],
-                answer: 1 // Obtain IP parameters
+                answer: 1
             },
             {
                 q: "The address pool of a DHCP server is configured with 10.92.71.0/25. The network administrator reserves 8 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
@@ -302,7 +284,7 @@
                     "119",
                     "108"
                 ],
-                answer: 2 // /25 = 128 total, 126 usable. 126 - 8 reserved + 1 (if .0 is not used) -> 128 - 2 (net/broad) - 1 (gateway?) - 8. Typically 126 usable - 8 = 118. Wait. /25 is 128 addresses. 2 reserved (net/broadcast). 126 host addresses. 126 - 8 = 118. Let's check calculation. 32-25=7 bits. 2^7=128. 128-2=126. 126-8 = 118. Correct answer is 118. Wait, option B is 118. Let's assume gateway uses one too? Usually yes. 118 or 119? If gateway is included in reserved 8, then 118. If not, 117. Let's stick to 118 as standard calculation."
+                answer: 1
             },
             {
                 q: "The address pool of a DHCP server is configured with 192.168.234.0/27. The network administrator reserves 22 IP addresses for IP phones. How many IP addresses are left in the pool to be assigned to other hosts?",
@@ -312,7 +294,7 @@
                     "8",
                     "21"
                 ],
-                answer: 2 // /27 = 32 addresses. Usable 30. 30 - 22 = 8.
+                answer: 2
             },
             {
                 q: "What information can be verified through the show ip dhcp binding command?",
@@ -322,7 +304,7 @@
                     "the IPv4 addresses that have been excluded from the DHCPv4 pool",
                     "the number of IP addresses remaining in the DHCP pool"
                 ],
-                answer: 0 // Assigned addresses
+                answer: 0
             },
             {
                 q: "What is the result when the DHCP servers are not operational in a network?",
@@ -332,7 +314,7 @@
                     "Workstations are assigned with IP addresses in the 169.254.0.0/16 network.",
                     "Workstations are assigned with the IP address 0.0.0.0."
                 ],
-                answer: 2 // APIPA (169.254.x.x)
+                answer: 2
             },
             {
                 q: "What is an advantage of configuring a Cisco router as a relay agent?",
@@ -342,7 +324,7 @@
                     "It can forward both broadcast and multicast messages on behalf of clients.",
                     "It will allow DHCPDISCOVER messages to pass without alteration."
                 ],
-                answer: 2 // Forward broadcast (as unicast)
+                answer: 2
             },
             {
                 q: "What is one indication that a Windows computer did not receive an IPv4 address from a DHCP server?",
@@ -352,7 +334,7 @@
                     "Windows displays a DHCP timeout message.",
                     "The computer cannot ping other devices on the same network with IP addresses in the 169.254.0.0/16 range."
                 ],
-                answer: 1 // 169.254 (APIPA)
+                answer: 1
             },
             {
                 q: "What is the first action in the boot sequence when a switch is powered on?",
@@ -362,7 +344,7 @@
                     "low-level CPU initialization",
                     "load a power-on self-test program"
                 ],
-                answer: 3 // POST (Power On Self Test)
+                answer: 3
             },
             {
                 q: "What is the reason that an ISP commonly assigns a DHCP address to a wireless router in a SOHO environment?",
@@ -372,47 +354,57 @@
                     "easy IP address management",
                     "easy configuration on ISP firewall"
                 ],
-                answer: 2 // Easy IP management
+                answer: 2
             },
             {
                 q: "What is the result of a network technician issuing the command ip dhcp excluded address 10.0.15.1 10.0.15.15 on a Cisco router?",
                 options: [
-                    "The Cisco router will exclude only the 10.0.15.1 and 10.0.15.15 IP addresses.",
+                    "The Cisco router will exclude only the 10.0.15.1 and 10.0.15.15 IP addresses...",
                     "The Cisco router will exclude 15 IP addresses from being leased to DHCP clients.",
                     "The Cisco router will automatically create a DHCP pool using a /28 mask.",
                     "The Cisco router will allow only the specified IP addresses to be leased to clients."
                 ],
-                answer: 1 // Range from .1 to .15 is 15 addresses
+                answer: 1
+            },
+            {
+                q: "What must an administrator have to reset a lost password on a router?",
+                options: [
+                    "a TFTP server",
+                    "a crossover cable",
+                    "access to another router",
+                    "physical access to the router"
+                ],
+                answer: 3
             },
             {
                 q: "When a client is requesting an initial address lease from a DHCP server, why is the DHCPREQUEST message sent as a broadcast?",
                 options: [
-                    "The client does not yet know the IP address of the DHCP server that sent the offer.",
-                    "The DHCP server may be on a different subnet.",
-                    "The client does not have a MAC address assigned yet.",
+                    "The client does not yet know the IP address of the DHCP server...",
+                    "The DHCP server may be on a different subnet...",
+                    "The client does not have a MAC address assigned yet...",
                     "The client may have received offers from multiple servers, and the broadcast serves to implicitly decline those other offers."
                 ],
-                answer: 3 // Implicitly decline others
+                answer: 3
             },
             {
                 q: "Which command will allow a network administrator to check the IP address that is assigned to a particular MAC address?",
                 options: [
-                    "Router# show running-config | section dhcp",
+                    "Router# show running-config I section_dhcp",
                     "Router# show ip dhcp server statistics",
                     "Router# show ip dhcp binding",
                     "Router# show ip dhcp pool"
                 ],
-                answer: 2 // show ip dhcp binding
+                answer: 2
             },
             {
-                q: "Which command, when issued in the interface configuration mode of a router, enables the interface to acquire an IPv4 address automatically from an ISP?",
+                q: "Which command, when issued in the interface configuration mode of a router, enables the interface to acquire an IPv4 address automatically from an ISP, when that link to the ISP is enabled?",
                 options: [
                     "service dhcp",
                     "ip address dhcp",
                     "ip helper-address",
                     "ip dhcp pool"
                 ],
-                answer: 1 // ip address dhcp
+                answer: 1
             },
             {
                 q: "Which DHCP IPv4 message contains the following information? Destination address: 255.255.255.255 Client IPv4 address: 0.0.0.0 Default gateway address: 0.0.0.0 Subnet mask: 0.0.0.0",
@@ -422,7 +414,17 @@
                     "DHCPOFFER",
                     "DHCPREQUEST"
                 ],
-                answer: 1 // DHCPDISCOVER (Initial broadcast)
+                answer: 1
+            },
+            {
+                q: "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
+                options: [
+                    "broadcast DHCPACK",
+                    "broadcast DHCPREQUEST",
+                    "unicast DHCPACK",
+                    "unicast DHCPREQUEST"
+                ],
+                answer: 1
             },
             {
                 q: "Which FHRP implementation is a Cisco-proprietary protocol that supports IPv4 load sharing?",
@@ -432,7 +434,17 @@
                     "VRRPv3",
                     "GLBP for IPv6"
                 ],
-                answer: 1 // GLBP
+                answer: 1
+            },
+            {
+                q: "Which FHRP implementation is a Cisco-proprietary protocol that supports IPv6 load balancing?",
+                options: [
+                    "GLBP",
+                    "GLBP for IPv6",
+                    "VRRPv3",
+                    "VRRPv2"
+                ],
+                answer: 1
             },
             {
                 q: "Which FHRP implementation is a nonproprietary IPv4-only election protocol which has one master router per group?",
@@ -442,7 +454,37 @@
                     "VRRPv2",
                     "VRRPv3"
                 ],
-                answer: 2 // VRRPv2
+                answer: 2
+            },
+            {
+                q: "Which FHRP implementation is a nonproprietary IPv4-only election protocol with limited scalability?",
+                options: [
+                    "VRRPv2",
+                    "GLBP",
+                    "GLBP for IPv6",
+                    "IRDP"
+                ],
+                answer: 0
+            },
+            {
+                q: "Which FHRP implementation is a nonproprietary protocol which relies on ICMP to provide IPv4 redundancy?",
+                options: [
+                    "VRRPv3",
+                    "GLBP for IPv6",
+                    "IRDP",
+                    "GLBP"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which FHRP implementation is Cisco-proprietary and permits only one router in a group to forward IPv6 packets?",
+                options: [
+                    "VRRPv3",
+                    "HSRP",
+                    "HSRP for IPv6",
+                    "VRRPv2"
+                ],
+                answer: 2
             },
             {
                 q: "Which kind of message is sent by a DHCP client when its IP address lease has expired?",
@@ -452,17 +494,27 @@
                     "a DHCPREQUEST unicast message",
                     "a DHCPDISCOVER broadcast message"
                 ],
-                answer: 3 // DISCOVER broadcast (Start over)
+                answer: 3
             },
             {
-                q: "Which kind of message is sent by a DHCP client when its IP address lease is about to expire (renewing)?",
+                q: "Which kind of message is sent by a DHCP client when its IP address lease is about to expire?",
                 options: [
                     "a DHCPREQUEST broadcast message",
                     "a DHCPDISCOVER unicast message",
                     "a DHCPDISCOVER broadcast message",
                     "a DHCPREQUEST unicast message"
                 ],
-                answer: 3 // REQUEST unicast (Renewal)
+                answer: 3
+            },
+            {
+                q: "Which message does an IPv4 host use to reply when it receives a DHCPOFFER message from a DHCP server?",
+                options: [
+                    "DHCPOFFER",
+                    "DHCPDISCOVER",
+                    "DHCPREQUEST",
+                    "DHCPACK"
+                ],
+                answer: 2
             },
             {
                 q: "Which protocol automates assignment of IP addresses on a network, and which port number does it use?",
@@ -472,37 +524,57 @@
                     "SMB and 22",
                     "DHCP and 53"
                 ],
-                answer: 0 // DHCP uses 67 (server) and 68 (client)
+                answer: 0
             },
             {
                 q: "Which statement describes HSRP?",
                 options: [
-                    "It is used within a group of routers for selecting an active device and a standby device.",
-                    "It uses ICMP to allow IPv4 hosts to locate routers.",
-                    "If the virtual router master fails, one router is elected as the virtual router master.",
+                    "It is used within a group of routers for selecting an active device and a standby device...",
+                    "It uses ICMP to allow IPv4 hosts to locate routers...",
+                    "If the virtual router master fails, one router is elected as the virtual router master...",
                     "It is an open standard protocol."
                 ],
-                answer: 0 // Active/Standby
+                answer: 0
+            },
+            {
+                q: "Which statement is true about DHCP operation?",
+                options: [
+                    "When a device that is configured to use DHCP boots, the client broadcasts a DHCPDISCOVER message...",
+                    "A client must wait for lease expiration before it sends another DHCPREQUEST message.",
+                    "If the client receives several DHCPOFFER messages from different servers, it sends a unicast DHCPREQUEST...",
+                    "The DHCPDISCOVER message contains the IP address and subnet mask..."
+                ],
+                answer: 0
             },
             {
                 q: "A company has recently implemented an 802.11n wireless network. Some users are complaining that the wireless network is too slow. Which solution is the best method to enhance the performance of the wireless network?",
                 options: [
-                    "Disable DHCP on the access point.",
+                    "Disable DHCP on the access point and assign static addresses to the wireless clients.",
                     "Upgrade the firmware on the wireless access point.",
                     "Split the traffic between the 2.4 GHz and 5 GHz frequency bands.",
-                    "Replace the wireless NICs on the computers."
+                    "Replace the wireless NICs on the computers that are experiencing slow connections."
                 ],
-                answer: 2 // Split traffic
+                answer: 2
             },
             {
                 q: "A laptop cannot connect to a wireless access point. Which two troubleshooting steps should be taken first?",
                 options: [
                     "Ensure that the correct network media is selected, and the wireless NIC is enabled.",
                     "Ensure that the laptop antenna is attached, and the correct network media is selected.",
-                    "Ensure that the wireless NIC is enabled and SSID is chosen.",
-                    "Ensure that the wireless SSID is chosen and NIC is configured for the proper frequency."
+                    "Ensure that the wireless NIC is enabled and SSID is chosen",
+                    "Ensure that the wireless SSID is chosen and NIC is configured for the proper frequency"
                 ],
-                answer: 2 // NIC enabled and SSID chosen
+                answer: 2
+            },
+            {
+                q: "A network administrator deploys a wireless router in a small law firm. Employee laptops join the WLAN and receive IP addresses in the 10.0.10.0/24 network. Which service is used on the wireless router to allow the employee laptops to access the internet?",
+                options: [
+                    "DHCP",
+                    "RADIUS",
+                    "DNS",
+                    "NAT"
+                ],
+                answer: 3
             },
             {
                 q: "A network administrator is configuring a RADIUS server connection on a Cisco 3500 series WLC. The configuration requires a shared secret password. What is the purpose for the shared secret password?",
@@ -512,17 +584,27 @@
                     "It is used to encrypt the messages between the WLC and the RADIUS server.",
                     "It allows users to authenticate and access the WLAN."
                 ],
-                answer: 2 // Encrypt messages between WLC and RADIUS
+                answer: 2
             },
             {
-                q: "A network administrator is configuring port security on a Cisco switch. The company security policy specifies that when a violation occurs, packets with unknown source addresses should be dropped and no notification should be sent. Which violation mode should be configured?",
+                q: "A network administrator is configuring DAI on a switch with the command ip arp inspection validate src-mac. What is the purpose of this configuration command?",
+                options: [
+                    "It checks the source MAC address in the Ethernet header against the user-configured ARP ACLs.",
+                    "It checks the source MAC address in the Ethernet header against the MAC address table.",
+                    "It checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body.",
+                    "It checks the source MAC address in the Ethernet header against the target MAC address in the ARP body."
+                ],
+                answer: 2
+            },
+            {
+                q: "A network administrator is configuring port security on a Cisco switch. The company security policy specifies that when a violation occurs, packets with unknown source addresses should be dropped and no notification should be sent. Which violation mode should be configured on the interfaces?",
                 options: [
                     "off",
                     "restrict",
                     "protect",
                     "shutdown"
                 ],
-                answer: 2 // Protect (drops, no notification)
+                answer: 2
             },
             {
                 q: "A network administrator is required to upgrade wireless access to end users in a building. To provide data rates up to 1.3 Gb/s and still be backward compatible with older devices, which wireless standard should be implemented?",
@@ -532,7 +614,17 @@
                     "802.11g",
                     "802.11b"
                 ],
-                answer: 1 // 802.11ac
+                answer: 1
+            },
+            {
+                q: "A network administrator is working to improve WLAN performance on a dual-band wireless router. What is a simple way to achieve a split-the-traffic result?",
+                options: [
+                    "Add a Wi-Fi range extender...",
+                    "Check and keep the firmware of the wireless router updated.",
+                    "Make sure that different SSIDs are used for the 2.4 GHz and 5 GHz bands.",
+                    "Require all wireless devices to use the 802.11n standard."
+                ],
+                answer: 2
             },
             {
                 q: "A network administrator of a college is configuring the WLAN user authentication process. Wireless users are required to enter username and password credentials that will be verified by a server. Which server would provide such a service?",
@@ -542,17 +634,27 @@
                     "RADIUS",
                     "SNMP"
                 ],
-                answer: 2 // RADIUS
+                answer: 2
+            },
+            {
+                q: "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards... The engineer decides to configure a 5 Ghz frequency band SSID for streaming... Why might this solution improve performance?",
+                options: [
+                    "Requiring the users to switch... is inconvenient...",
+                    "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited to streaming multimedia.",
+                    "The 5 GHz band has a greater range...",
+                    "The only users that can switch... will be those with the latest wireless NICs..."
+                ],
+                answer: 1
             },
             {
                 q: "A technician is about to install and configure a wireless network at a small branch office. What is the first security measure the technician should apply immediately upon powering up the wireless router?",
                 options: [
-                    "Enable MAC address filtering.",
-                    "Configure encryption.",
+                    "Enable MAC address filtering...",
+                    "Configure encryption...",
                     "Change the default user-name and password of the wireless router.",
                     "Disable the wireless network SSID broadcast."
                 ],
-                answer: 2 // Change default credentials
+                answer: 2
             },
             {
                 q: "A technician is configuring the channel on a wireless router to either 1, 6, or 11. What is the purpose of adjusting the channel?",
@@ -562,7 +664,27 @@
                     "to disable broadcasting of the SSID",
                     "to provide stronger security modes"
                 ],
-                answer: 1 // Avoid interference
+                answer: 1
+            },
+            {
+                q: "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this?",
+                options: [
+                    "Configure the 5 GHz band for streaming multimedia... and the 2.4 GHz band for basic internet traffic...",
+                    "Configure the security mode to WPA Personal...",
+                    "Configure the 2.4 GHz band for basic internet traffic... and security mode...",
+                    "Configure the security mode to WPA Personal... for both networks and a common SSID..."
+                ],
+                answer: 0
+            },
+            {
+                q: "A technician is troubleshooting a slow WLAN that consists of 802.11b and 802.11g devices. A new 802.11n/ac dual-band router has been deployed... What can the technician do to address the slow wireless speed?",
+                options: [
+                    "Split the wireless traffic between the 802.11n 2.4 GHz band and the 5 GHz band.",
+                    "Update the firmware on the new router.",
+                    "Configure devices to use a different channel.",
+                    "Change the SSID."
+                ],
+                answer: 0
             },
             {
                 q: "An IT security specialist enables port security on a switch port of a Cisco switch. What is the default violation mode in use until the switch port is configured to use a different violation mode?",
@@ -572,17 +694,47 @@
                     "restrict",
                     "protect"
                 ],
-                answer: 0 // Shutdown is default
+                answer: 0
             },
             {
-                q: "The company handbook states that employees cannot have microwave ovens in their offices. Instead, all employees must use the microwave ovens located in the employee cafeteria. What wireless security risk is the company trying to avoid?",
+                q: "As part of the new security policy, all switches on the network are configured to automatically learn MAC addresses for each port... When the switches are brought back online, the dynamically learned MAC addresses are retained. Which port security configuration enabled this?",
+                options: [
+                    "auto secure MAC addresses",
+                    "dynamic secure MAC addresses",
+                    "static secure MAC addresses",
+                    "sticky secure MAC addresses"
+                ],
+                answer: 3
+            },
+            {
+                q: "On a Cisco 3504 WLC dashboard, which option provides access to the full menu of features?",
+                options: [
+                    "Access Points",
+                    "Network Summary",
+                    "Advanced",
+                    "Rogues"
+                ],
+                answer: 2
+            },
+            {
+                q: "On a Cisco 3504 WLC Summary page (Advanced > Summary), which tab allows a network administrator to access and configure a WLAN for a specific security option such as WPA2?",
+                options: [
+                    "MANAGEMENT",
+                    "WIRELESS",
+                    "WLANS",
+                    "SECURITY"
+                ],
+                answer: 2
+            },
+            {
+                q: "The company handbook states that employees cannot have microwave ovens in their offices... What wireless security risk is the company trying to avoid?",
                 options: [
                     "improperly configured devices",
                     "rogue access points",
                     "accidental interference",
                     "interception of data"
                 ],
-                answer: 2 // Interference (Microwaves interfere with 2.4GHz)
+                answer: 2
             },
             {
                 q: "True or False? In the 802.1X standard, the client attempting to access the network is referred to as the supplicant.",
@@ -590,7 +742,7 @@
                     "true",
                     "false"
                 ],
-                answer: 0 // True
+                answer: 0
             },
             {
                 q: "What are the two methods that are used by a wireless NIC to discover an AP?",
@@ -600,7 +752,27 @@
                     "initiating a three-way handshake and transmitting a probe request",
                     "sending an ARP request and initiating a three-way handshake"
                 ],
-                answer: 1 // Beacons (passive) and Probe Requests (active)
+                answer: 1
+            },
+            {
+                q: "What are three techniques for mitigating VLAN attacks?",
+                options: [
+                    "Enable trunking manually., Disable DTP, and Set the native VLAN to an unused VLAN",
+                    "Disable DTP, Enable Source Guard, and Use private VLANS",
+                    "Enable Source Guard, Use private VLANs, and Enable BPDU guard.",
+                    "Set the native VLAN to an unused VLAN, use private VLANs, and Enable BPDU guard"
+                ],
+                answer: 0
+            },
+            {
+                q: "What are two protocols that are used by AAA to authenticate users against a central database of usernames and password?",
+                options: [
+                    "SSH and CHAP",
+                    "HTTPS and TACACS+",
+                    "TACACS+ and RADIUS",
+                    "RADIUS and CHAP"
+                ],
+                answer: 2
             },
             {
                 q: "What device is considered a supplicant during the 802.1X authentication process?",
@@ -610,7 +782,7 @@
                     "the client that is requesting authentication",
                     "the switch that is controlling network access"
                 ],
-                answer: 2 // The client
+                answer: 2
             },
             {
                 q: "What is a wireless security mode that requires a RADIUS server to authenticate wireless users?",
@@ -620,7 +792,7 @@
                     "enterprise",
                     "WEP"
                 ],
-                answer: 2 // Enterprise
+                answer: 2
             },
             {
                 q: "What is an advantage of SSID cloaking?",
@@ -628,29 +800,29 @@
                     "Clients will have to manually identify the SSID to connect to the network.",
                     "It is the best way to secure a wireless network.",
                     "SSIDs are very difficult to discover because APs do not broadcast them.",
-                    "It provides free Internet access in public locations."
+                    "It provides free Internet access in public locations..."
                 ],
-                answer: 0 // Manual identification required (security by obscurity, weak)
+                answer: 0
             },
             {
                 q: "What is the function provided by CAPWAP protocol in a corporate wireless network?",
                 options: [
-                    "CAPWAP creates a tunnel on TCP ports.",
-                    "CAPWAP provides the encapsulation and forwarding of wireless user traffic between an AP and a WLC.",
-                    "CAPWAP provides connectivity between an AP using IPv6 and client using IPv4.",
-                    "CAPWAP provides the encryption of wireless user traffic between an AP and a client."
+                    "CAPWAP creates a tunnel on TCP ports...",
+                    "CAPWAP provides the encapsulation and forwarding of wireless user traffic between an access point and a wireless LAN controller.",
+                    "CAPWAP provides connectivity between an access point using IPv6...",
+                    "CAPWAP provides the encryption of wireless user traffic between an access point and a wireless client."
                 ],
-                answer: 1 // Encapsulation AP <-> WLC
+                answer: 1
             },
             {
                 q: "What is the result of a DHCP starvation attack?",
                 options: [
-                    "The attacker provides incorrect DNS and default gateway information.",
+                    "The attacker provides incorrect DNS...",
                     "The IP addresses assigned to legitimate clients are hijacked.",
                     "Clients receive IP address assignments from a rogue DHCP server.",
                     "Legitimate clients are unable to lease IP addresses."
                 ],
-                answer: 3 // Unable to lease (pool exhausted)
+                answer: 3
             },
             {
                 q: "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
@@ -660,7 +832,277 @@
                     "Enable port security.",
                     "Place unused ports in an unused VLAN."
                 ],
-                answer: 2 // Port security limits MACs per port
+                answer: 2
+            },
+            {
+                q: "What represents a best practice concerning discovery protocols such as CDP and LLDP on network devices?",
+                options: [
+                    "Enable CDP on edge devices, and enable LLDP on interior devices.",
+                    "Use the open standard LLDP rather than CDP.",
+                    "Use the default router settings for CDP and LLDP.",
+                    "Disable both protocols on all interfaces where they are not required."
+                ],
+                answer: 3
+            },
+            {
+                q: "What security benefit is gained from enabling BPDU guard on PortFast enabled interfaces?",
+                options: [
+                    "preventing buffer overflow attacks",
+                    "preventing rogue switches from being added to the network",
+                    "protecting against Layer 2 loops",
+                    "enforcing the placement of root bridges"
+                ],
+                answer: 2
+            },
+            {
+                q: "What two IEEE 802.11 wireless standards operate only in the 5 GHz range?",
+                options: [
+                    "802.11g and 802.11a",
+                    "802.11ad and 802.11b",
+                    "802.11ac and 802.11a",
+                    "802.11a and 802.11ad"
+                ],
+                answer: 2
+            },
+            {
+                q: "What type of wireless antenna is best suited for providing coverage in large open spaces, such as hallways or large conference rooms?",
+                options: [
+                    "Yagi",
+                    "omnidirectional",
+                    "dish",
+                    "directional"
+                ],
+                answer: 1
+            },
+            {
+                q: "Which access control component, implementation, or protocol audits what users' actions are performed on the network?",
+                options: [
+                    "Accounting",
+                    "Authorization",
+                    "Authentication",
+                    "802.1X"
+                ],
+                answer: 0
+            },
+            {
+                q: "Which access control component, implementation, or protocol collects and reports usage data?",
+                options: [
+                    "accounting",
+                    "authentication",
+                    "authorization",
+                    "802.1X"
+                ],
+                answer: 0
+            },
+            {
+                q: "Which access control component, implementation, or protocol controls what users can do on the network?",
+                options: [
+                    "accounting",
+                    "802.1X",
+                    "authorization",
+                    "authentication"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which access control component, implementation, or protocol controls who is permitted to access a network?",
+                options: [
+                    "authorization",
+                    "802.1X",
+                    "accounting",
+                    "authentication"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which access control component, implementation, or protocol indicates success or failure of a client-requested service with a PASS or FAIL message?",
+                options: [
+                    "accounting",
+                    "authentication",
+                    "802.1X",
+                    "Authorization"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which access control component, implementation, or protocol is based on device roles of supplicant, authenticator, and authentication server?",
+                options: [
+                    "accounting",
+                    "authentication",
+                    "authorization",
+                    "802.1X"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which access control component, implementation, or protocol is based upon usernames and passwords?",
+                options: [
+                    "802.1X",
+                    "accounting",
+                    "authentication",
+                    "authorization"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which access control component, implementation, or protocol is implemented either locally or as a server-based solution?",
+                options: [
+                    "authorization",
+                    "802.1X",
+                    "accounting",
+                    "authentication"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which access control component, implementation, or protocol logs EXEC and configuration commands configured by a user?",
+                options: [
+                    "authentication",
+                    "authorization",
+                    "802.1X",
+                    "accounting"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which access control component, implementation, or protocol restricts LAN access through publicly accessible switch ports?",
+                options: [
+                    "802.1X",
+                    "authorization",
+                    "accounting",
+                    "authentication"
+                ],
+                answer: 0
+            },
+            {
+                q: "Which authentication method stores usernames and passwords in the router and is ideal for small networks?",
+                options: [
+                    "server-based AAA over TACACS+",
+                    "local AAA over RADIUS",
+                    "server-based AAA",
+                    "local AAA"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which component of AAA allows an administrator to track individuals who access network resources and any changes that are made to those resources?",
+                options: [
+                    "authentication",
+                    "accounting",
+                    "accessibility",
+                    "authorization"
+                ],
+                answer: 1
+            },
+            {
+                q: "Which component of AAA is used to determine which resources a user can access and which operations the user is allowed to perform?",
+                options: [
+                    "accounting",
+                    "authentication",
+                    "auditing",
+                    "authorization"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which feature on a switch makes it vulnerable to VLAN hopping attacks?",
+                options: [
+                    "the mixed duplex mode enabled for all ports by default",
+                    "the limited size of content-addressable memory space",
+                    "mixed port bandwidth support enabled for all ports by default",
+                    "the automatic trunking port feature enabled for all ports by default"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which feature or configuration on a switch makes it vulnerable to VLAN double-tagging attacks?",
+                options: [
+                    "the limited size of content-addressable memory space",
+                    "the automatic trunking port feature enabled for all ports by default",
+                    "the native VLAN of the trunking port being the same as a user VLAN",
+                    "mixed duplex mode enabled for all ports by default"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which Layer 2 attack will result in legitimate users not getting valid IP addresses?",
+                options: [
+                    "ARP spoofing",
+                    "DHCP starvation",
+                    "IP address spoofing",
+                    "MAC address flooding"
+                ],
+                answer: 1
+            },
+            {
+                q: "Which protocol can be used to monitor the network?",
+                options: [
+                    "DHCP",
+                    "SNMP",
+                    "RADIUS",
+                    "AAA"
+                ],
+                answer: 1
+            },
+            {
+                q: "Which protocol should be used to mitigate the vulnerability of using Telnet to remotely manage network devices?",
+                options: [
+                    "SNMP",
+                    "TFTP",
+                    "SSH",
+                    "SCP"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which service can be used on a wireless router to prioritize network traffic among different types of applications so that voice and video data are prioritized over email and web data?",
+                options: [
+                    "QoS",
+                    "DNS",
+                    "DHCP",
+                    "NAT"
+                ],
+                answer: 0
+            },
+            {
+                q: "Which statement describes the behavior of a switch when the MAC address table is full?",
+                options: [
+                    "It treats frames as unknown unicast and floods all incoming frames to all ports on the switch.",
+                    "It treats frames as unknown unicast and floods all incoming frames to all ports across multiple switches.",
+                    "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN.",
+                    "It treats frames as unknown unicast and floods all incoming frames to all ports within the collision domain."
+                ],
+                answer: 0
+            },
+            {
+                q: "Which step is required before creating a new WLAN on a Cisco 3500 series WLC?",
+                options: [
+                    "Create a new SSID.",
+                    "Build or have an SNMP server available.",
+                    "Build or have a RADIUS server available.",
+                    "Create a new VLAN interface."
+                ],
+                answer: 3
+            },
+            {
+                q: "Which three Cisco products focus on endpoint security solutions?",
+                options: [
+                    "IPS Sensor Appliance, Adaptive Security Appliance, and Email Security Appliance",
+                    "Web Security Appliance, Email Security Appliance and NAC Appliance",
+                    "Web Security Appliance, Email Security Appliance and SSL/IPsec VPN Appliance",
+                    "Adaptive Security Appliance, Email Security Appliance and NAC Appliance"
+                ],
+                answer: 1
+            },
+            {
+                q: "Which three parameters would need to be changed if best practices are being implemented for a home wireless AP?",
+                options: [
+                    "wireless client operating system password, wireless beacon time, and wireless network password",
+                    "antenna frequency, wireless network password, and wireless client operating system password",
+                    "wireless network password, AP password, and SSID",
+                    "wireless beacon time, wireless network password, and AP password"
+                ],
+                answer: 2
             },
             {
                 q: "Which two Cisco solutions help prevent DHCP starvation attacks?",
@@ -670,7 +1112,47 @@
                     "Dynamic ARP Inspection",
                     "Port Security and IP Source Guard"
                 ],
-                answer: 0 // Port Security (limits MACs) and DHCP Snooping (rate limit)
+                answer: 0
+            },
+            {
+                q: "Which two commands can be used to enable BPDU guard on a switch?",
+                options: [
+                    "S1(config)# spanning-tree bpduguard default",
+                    "S1(config-if)# spanning-tree portfast bpduguard",
+                    "S1(config-if)# enable spanning-tree bpduguard",
+                    "S1(config-if)# spanning-tree bpduguard enable"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which type of management frame may regularly be broadcast by an AP?",
+                options: [
+                    "authentication",
+                    "probe request",
+                    "probe response",
+                    "beacon"
+                ],
+                answer: 3
+            },
+            {
+                q: "Which type of VLAN-hopping attack may be prevented by designating an unused VLAN as the native VLAN?",
+                options: [
+                    "DHCP spoofing",
+                    "DHCP starvation",
+                    "VLAN double-tagging",
+                    "DTP spoofing"
+                ],
+                answer: 2
+            },
+            {
+                q: "Which type of wireless network commonly uses Bluetooth or ZigBee devices?",
+                options: [
+                    "wireless wide-area network",
+                    "wireless personal-area network",
+                    "wireless local-area network",
+                    "wireless metropolitan-area network"
+                ],
+                answer: 1
             },
             {
                 q: "Which type of wireless network is based on the 802.11 standard and a 2.4-GHz or 5-GHz radio frequency?",
@@ -680,114 +1162,115 @@
                     "wireless local-area network",
                     "wireless personal-area network"
                 ],
-                answer: 2 // WLAN
+                answer: 2
             },
             {
-                q: "A router has used the OSPF protocol to learn a route to the 172.16.32.0/19 network. Which command will implement a backup floating static route to this network?",
+                q: "Which type of wireless network is suitable for national and global communications?",
                 options: [
-                    "ip route 172.16.0.0 255.255.224.0 S0/0/0 100",
-                    "ip route 172.16.0.0 255.255.240.0 S0/0/0 200",
-                    "ip route 172.16.32.0 255.255.224.0 S0/0/0 200",
-                    "ip route 172.16.32.0 255.255.0.0 S0/0/0 100"
+                    "wireless metropolitan-area network",
+                    "wireless local-area network",
+                    "wireless personal-area network",
+                    "wireless wide-area network"
                 ],
-                answer: 2 // Destination matches /19 (255.255.224.0), AD 200 > OSPF (110)
+                answer: 3
             },
             {
-                q: "An administrator issues the ipv6 route 2001:db8:acad:1::/32 gigabitethernet0/0 2001:db8:acad:6::1 100 command on a router. What administrative distance is assigned to this route?",
+                q: "Which type of wireless network is suitable for providing wireless access to a city or district?",
                 options: [
-                    "0",
-                    "1",
-                    "32",
-                    "100"
+                    "wireless wide-area network",
+                    "wireless personal-area network",
+                    "wireless local-area network",
+                    "wireless metropolitan-area network"
                 ],
-                answer: 3 // 100
+                answer: 3
             },
             {
-                q: "Ipv6 route 2001:0DB8::/32 2001:0DB8:3000::1 Which static route is configured here?",
+                q: "Which type of wireless network is suitable for use in a home or office?",
                 options: [
-                    "Floating static",
-                    "Recursive static",
-                    "Directly attached static",
-                    "Fully specified static"
+                    "wireless wide-area network",
+                    "wireless personal-area network",
+                    "wireless local-area network",
+                    "wireless metropolitan-area network"
                 ],
-                answer: 1 // Recursive (next hop is IP only, no interface)
+                answer: 2
             },
             {
-                q: "On which two routers would a default static route be configured?",
+                q: "Which type of wireless network often makes use of devices mounted on buildings?",
                 options: [
-                    "gateway router of last resort and the backup router to dynamic routing",
-                    "gateway router of last resort and the edge router",
-                    "router running an IOS prior to 12.0",
-                    "stub router and edge router"
+                    "wireless local-area network",
+                    "wireless metropolitan-area network",
+                    "wireless personal-area network",
+                    "wireless wide-area network"
                 ],
-                answer: 3 // Stub (one exit) and Edge (to ISP)
+                answer: 1
             },
             {
-                q: "What characteristic completes the following statement? When an IPv6 static route is configured, the next-hop address can be",
+                q: "Which type of wireless network uses low powered transmitters for a short-range network, usually 20 to 30 ft. (6 to 9 meters)?",
                 options: [
-                    "a destination host route with a /128 prefix.",
-                    "the \"show ipv6 route static\" command.",
-                    "an IPv6 link-local address on the adjacent router.",
-                    "the interface type and interface number."
+                    "wireless metropolitan-area network",
+                    "wireless personal-area network",
+                    "wireless local-area network",
+                    "wireless wide-area network"
                 ],
-                answer: 2 // link-local address
+                answer: 1
             },
             {
-                q: "What happens to a static route entry in a routing table when the outgoing interface associated with that route goes into the down state?",
+                q: "Which type of wireless network uses transmitters to cover a medium-sized network, usually up to 300 feet (91.4 meters)?",
                 options: [
-                    "The static route is removed from the routing table.",
-                    "The router polls neighbors for a replacement route.",
-                    "The router automatically redirects the static route to use another interface.",
-                    "The static route remains in the table because it was defined as static."
+                    "wireless personal-area network",
+                    "wireless metropolitan-area network",
+                    "wireless wide-area network",
+                    "wireless local-area network"
                 ],
-                answer: 0 // Removed
+                answer: 3
             },
             {
-                q: "What is a characteristic of a floating static route?",
+                q: "Which type of wireless network uses transmitters to provide coverage over an extensive geographic area?",
                 options: [
-                    "When it is configured, it creates a gateway of last resort.",
-                    "It is used to provide load balancing between static routes.",
-                    "It is simply a static route with 0.0.0.0/0 as the destination IPv4 address.",
-                    "It is configured with a higher administrative distance than the original dynamic routing protocol has."
+                    "wireless metropolitan-area network",
+                    "wireless local-area network",
+                    "wireless personal-area network",
+                    "wireless wide-area network"
                 ],
-                answer: 3 // Higher AD (Backup)
+                answer: 3
             },
             {
-                q: "What is an advantage of using dynamic routing protocols instead of static routing?",
+                q: "Which type of wireless network uses transmitters to provide wireless service over a large urban region?",
                 options: [
-                    "easier to implement",
-                    "more secure in controlling routing updates",
-                    "fewer router resource overhead requirements",
-                    "ability to actively search for new routes if the current path becomes unavailable"
+                    "wireless wide-area network",
+                    "wireless personal-area network",
+                    "wireless metropolitan-area network",
+                    "wireless local-area network."
                 ],
-                answer: 3 // React to topology changes
+                answer: 2
             },
             {
-                q: "Which advantages are provided by static routing?",
+                q: "Which wireless network topology would be used by network engineers to provide a wireless network for an entire college building?",
                 options: [
-                    "Static routing does not advertise over the network, uses less network bandwidth and fewer CPU operations",
-                    "Configuration of static routes is error-free.",
-                    "Static routes scale well as the network grows.",
-                    "No intervention is required to maintain changing route information."
+                    "ad hoc",
+                    "hotspot",
+                    "infrastructure",
+                    "mixed mode"
                 ],
-                answer: 0 // Low overhead, no advertisements
+                answer: 2
             },
             {
-                q: "Which feature on a Cisco router permits the forwarding of traffic for which there is no specific route?",
+                q: "A network administrator configures the interface fa0/0 on the router R1 with the command ip address 172.16.1.254 255.255.255.0. However, when the administrator issues the command show ip route, the routing table does not show the directly connected network. What is the possible cause of the problem?",
                 options: [
-                    "next-hop",
-                    "gateway of last resort",
-                    "route source",
-                    "outgoing interface"
+                    "The subnet mask is incorrect for the IPv4 address.",
+                    "The configuration needs to be saved first.",
+                    "The interface fa0/0 has not been activated.",
+                    "No packets with a destination network of 172.16.1.0 have been sent to R1."
                 ],
-                answer: 1 // Gateway of last resort
+                answer: 2
             }
         ];
 
-        // State
+        // State variables
+        let questionsDB = [];
         const QUESTIONS_PER_PAGE = 20;
         let currentPage = 0;
-        let userAnswers = new Array(questionsDB.length).fill(null);
+        let userAnswers = [];
         let score = 0;
 
         // DOM Elements
@@ -799,34 +1282,36 @@
         const nextBtn = document.getElementById('next-page-btn');
         const totalQCountEl = document.getElementById('total-q-count');
 
-        // Initialize
-        totalQCountEl.innerText = questionsDB.length;
+        // Init
+        totalQCountEl.innerText = originalQuestionsDB.length;
 
-        function startQuiz() {
+        function startQuiz(randomize) {
+            // Clone original data to avoid modifying it permanently
+            questionsDB = JSON.parse(JSON.stringify(originalQuestionsDB));
+            
+            if (randomize) {
+                // Fisher-Yates Shuffle
+                for (let i = questionsDB.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [questionsDB[i], questionsDB[j]] = [questionsDB[j], questionsDB[i]];
+                }
+            }
+
+            // Reset State
+            userAnswers = new Array(questionsDB.length).fill(null);
+            score = 0;
+            currentPage = 0;
+            updateScoreDisplay();
+
             startScreen.classList.add('hidden');
             quizScreen.classList.remove('hidden');
             loadPage(0);
         }
 
-        // --- New Function to Shuffle Questions ---
-        function startRandomQuiz() {
-            // Shuffle the array using Fisher-Yates
-            for (let i = questionsDB.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [questionsDB[i], questionsDB[j]] = [questionsDB[j], questionsDB[i]];
-            }
-            // Reset user answers since indices have changed
-            userAnswers = new Array(questionsDB.length).fill(null);
-            score = 0;
-            updateScoreDisplay();
-            
-            startQuiz();
-        }
-        // ----------------------------------------
-
         function loadPage(pageIndex) {
             currentPage = pageIndex;
             questionsContainer.innerHTML = '';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
             
             const start = pageIndex * QUESTIONS_PER_PAGE;
             const end = Math.min(start + QUESTIONS_PER_PAGE, questionsDB.length);
@@ -835,9 +1320,8 @@
             pageInfo.innerText = `صفحة ${currentPage + 1} من ${Math.ceil(questionsDB.length / QUESTIONS_PER_PAGE)}`;
             document.getElementById('progress-indicator').innerText = `السؤال ${start + 1} - ${end}`;
 
-            // Check if last page
             if (end >= questionsDB.length) {
-                nextBtn.innerText = "إنهاء الاختبار وعرض النتيجة 🏁";
+                nextBtn.innerText = "إنهاء وعرض النتيجة 🏁";
                 nextBtn.onclick = showResults;
             } else {
                 nextBtn.innerText = "الصفحة التالية ⬅️";
@@ -848,89 +1332,89 @@
             for (let i = start; i < end; i++) {
                 const q = questionsDB[i];
                 const qEl = document.createElement('div');
-                qEl.className = "bg-white p-6 rounded-xl shadow-sm border border-gray-100";
+                qEl.className = "question-card bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100";
                 
-                // Question Header
                 qEl.innerHTML = `
-                    <div class="mb-4 border-b border-gray-100 pb-3">
-                        <span class="text-blue-600 font-bold text-sm bg-blue-50 px-2 py-1 rounded">Question ${i + 1}</span>
-                        <p class="english-text text-lg font-medium text-gray-800 mt-2 leading-relaxed">${q.q}</p>
+                    <div class="mb-6 border-b border-gray-100 pb-4">
+                        <span class="text-blue-600 font-bold text-xs bg-blue-50 px-3 py-1 rounded-full uppercase tracking-wider">Question ${i + 1}</span>
+                        <p class="english-text text-lg md:text-xl font-medium text-gray-800 mt-3 leading-relaxed">${q.q}</p>
                     </div>
-                    <div class="space-y-2" id="options-${i}"></div>
-                    <div id="feedback-${i}" class="hidden mt-3 p-3 rounded-lg text-sm font-bold english-text"></div>
+                    <div class="space-y-3" id="options-${i}"></div>
+                    <div id="feedback-${i}" class="hidden mt-4 p-4 rounded-xl text-sm font-bold english-text animate-pulse"></div>
                 `;
 
-                // Render Options
                 const optsContainer = qEl.querySelector(`#options-${i}`);
                 q.options.forEach((opt, optIdx) => {
                     const btn = document.createElement('button');
-                    btn.className = `w-full english-text text-left p-3 rounded-lg border border-gray-200 hover:bg-gray-50 flex items-start transition ${userAnswers[i] !== null ? 'cursor-default' : ''}`;
+                    btn.className = `w-full english-text text-left p-4 rounded-xl border-2 border-transparent bg-gray-50 hover:bg-gray-100 flex items-start transition duration-200 ${userAnswers[i] !== null ? 'cursor-default opacity-80' : 'hover:border-blue-200'}`;
                     
-                    const label = String.fromCharCode(65 + optIdx); // A, B, C...
+                    const label = String.fromCharCode(65 + optIdx);
                     
                     btn.innerHTML = `
                         <span class="option-label flex-shrink-0">${label}</span>
-                        <span class="pt-1">${opt}</span>
+                        <span class="pt-1 text-gray-700 font-medium">${opt}</span>
                     `;
 
                     if (userAnswers[i] === null) {
                         btn.onclick = () => checkAnswer(i, optIdx, btn);
                     } else {
-                        // Restore state if already answered
-                        if (optIdx === q.answer) btn.classList.add('correct');
-                        if (optIdx === userAnswers[i] && optIdx !== q.answer) btn.classList.add('wrong');
-                        if (optIdx === userAnswers[i]) btn.classList.add('selected');
+                        // Restore state
+                        if (optIdx === q.answer) btn.classList.add('correct', 'bg-green-50', 'border-green-500');
+                        else if (optIdx === userAnswers[i] && optIdx !== q.answer) btn.classList.add('wrong', 'bg-red-50', 'border-red-500');
+                        else if (optIdx === userAnswers[i]) btn.classList.add('selected');
                     }
                     
                     optsContainer.appendChild(btn);
                 });
 
-                // Restore feedback if answered
+                // Restore feedback
                 if (userAnswers[i] !== null) {
                     const feedbackEl = qEl.querySelector(`#feedback-${i}`);
-                    feedbackEl.classList.remove('hidden');
-                    if (userAnswers[i] === questionsDB[i].answer) {
-                        feedbackEl.classList.add('bg-green-50', 'text-green-700');
-                        feedbackEl.innerText = "Correct Answer ✅";
+                    feedbackEl.classList.remove('hidden', 'animate-pulse');
+                    if (userAnswers[i] === q.answer) {
+                        feedbackEl.classList.add('bg-green-100', 'text-green-800');
+                        feedbackEl.innerText = "✅ Correct Answer";
                     } else {
-                        feedbackEl.classList.add('bg-red-50', 'text-red-700');
-                        feedbackEl.innerText = `Incorrect ❌. Correct: ${String.fromCharCode(65 + questionsDB[i].answer)}`;
+                        feedbackEl.classList.add('bg-red-100', 'text-red-800');
+                        feedbackEl.innerText = `❌ Incorrect. Correct Answer: ${String.fromCharCode(65 + q.answer)}`;
                     }
                 }
 
                 questionsContainer.appendChild(qEl);
             }
-
-            // Scroll to top
-            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function checkAnswer(qIdx, selectedOptIdx, btn) {
-            if (userAnswers[qIdx] !== null) return; // Prevent re-answering
+            if (userAnswers[qIdx] !== null) return;
             
             userAnswers[qIdx] = selectedOptIdx;
             const q = questionsDB[qIdx];
             const feedbackEl = document.getElementById(`feedback-${qIdx}`);
             const allBtns = document.getElementById(`options-${qIdx}`).querySelectorAll('button');
 
-            // Visual Updates
-            allBtns.forEach(b => b.classList.add('cursor-default')); // Disable hover
+            // Disable all buttons
+            allBtns.forEach(b => {
+                b.disabled = true;
+                b.classList.remove('hover:bg-gray-100', 'hover:border-blue-200');
+                b.classList.add('cursor-default');
+            });
+
+            feedbackEl.classList.remove('hidden');
 
             if (selectedOptIdx === q.answer) {
                 score++;
-                btn.classList.add('correct', 'selected');
-                feedbackEl.classList.remove('hidden');
-                feedbackEl.classList.add('bg-green-50', 'text-green-700');
-                feedbackEl.innerText = "Correct Answer ✅";
+                btn.classList.add('correct', 'bg-green-50', 'border-green-500');
+                feedbackEl.classList.add('bg-green-100', 'text-green-800');
+                feedbackEl.innerText = "✅ Correct Answer";
                 updateScoreDisplay();
             } else {
-                btn.classList.add('wrong', 'selected');
+                btn.classList.add('wrong', 'bg-red-50', 'border-red-500');
                 // Highlight correct
-                allBtns[q.answer].classList.add('correct');
+                const correctBtn = allBtns[q.answer];
+                correctBtn.classList.add('correct', 'bg-green-50', 'border-green-500');
                 
-                feedbackEl.classList.remove('hidden');
-                feedbackEl.classList.add('bg-red-50', 'text-red-700');
-                feedbackEl.innerText = `Incorrect ❌. Correct Answer: ${String.fromCharCode(65 + q.answer)}`;
+                feedbackEl.classList.add('bg-red-100', 'text-red-800');
+                feedbackEl.innerText = `❌ Incorrect. Correct Answer: ${String.fromCharCode(65 + q.answer)}`;
             }
         }
 
@@ -948,10 +1432,22 @@
             
             const percentage = Math.round((score / questionsDB.length) * 100);
             document.getElementById('final-score').innerText = `${percentage}%`;
-            document.getElementById('answered-count').innerText = userAnswers.filter(a => a !== null).length;
+            document.getElementById('correct-count').innerText = score;
             document.getElementById('total-count-final').innerText = questionsDB.length;
+            
+            // Color code the score
+            const scoreEl = document.getElementById('final-score');
+            if(percentage >= 80) scoreEl.classList.replace('text-blue-600', 'text-green-600');
+            else if(percentage < 50) scoreEl.classList.replace('text-blue-600', 'text-red-600');
         }
-
     </script>
 </body>
 </html>
+
+
+
+    <!-- 
+     
+        <i class="material-icons pa" style="font-size: 40px;"  >&#xe90d;</i>
+
+        -->
